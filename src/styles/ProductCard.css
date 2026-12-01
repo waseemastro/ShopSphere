@@ -32,13 +32,16 @@
 
 
 .boxes button {
+    .boxes button {
     margin: 5px;
     height: 30px;
-    width: stretch;
+    width: calc(100% - 10px);
+    box-sizing: border-box;
     border-radius: 5px;
 }
+}
 
-details-btn {
+.details-btn {
     margin: 5px;
 }
 
