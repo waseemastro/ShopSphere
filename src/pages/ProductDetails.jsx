@@ -4,6 +4,7 @@ import { useParams } from "react-router";
 import { useDispatch } from "react-redux";
 import { addToCart } from "../features/cart/cartSlice";
 import "../styles/StorePages.css";
+import { API_URL } from "../services/api";
 
 function ProductDetails() {
     const { id } = useParams();
@@ -21,7 +22,7 @@ function ProductDetails() {
                 setLoading(true);
                 setError(null);
 
-                const response = await fetch(`/api/products/${id}`, {
+                const response = await fetch(`${API_URL}/${id}`, {
                     signal: controller.signal
                 });
 

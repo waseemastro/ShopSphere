@@ -1,5 +1,5 @@
 
-const API_URL = import.meta.env.DEV
+export const API_URL = import.meta.env.DEV
     ? "/api/products"
     : "https://dummyjson.com/products";
 
