@@ -1,0 +1,196 @@
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    min-height: 70px;
+    width: 100%;
+    padding: 10px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* background: linear-gradient(
+        rgb(1, 1, 120),
+        rgb(11, 11, 202)
+    ); */
+    background: linear-gradient(135deg, #2c2fe4, #31e7c6);
+}
+
+/* Logo */
+
+.navbar h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.navbar h1 a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar h1 a:hover {
+    color: rgb(214, 141, 6);
+}
+
+/* Navigation Menu */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-menu ul {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu ul a,
+.nav-auth a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-menu ul a:hover,
+.nav-auth a:hover {
+    color: rgb(214, 141, 6);
+}
+
+/* Authentication */
+
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-auth span {
+    color: white;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.nav-auth button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    color: #010178;
+    cursor: pointer;
+}
+
+.nav-auth button:hover {
+    background: rgb(214, 141, 6);
+    color: white;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+/* =========================
+   TABLET AND MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        min-height: 65px;
+        padding: 12px 18px;
+        flex-wrap: wrap;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    /* Show Hamburger */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide Menu Initially */
+
+    .nav-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px 0 10px;
+    }
+
+    /* Show Menu on Click */
+
+    .nav-menu.open {
+        display: flex;
+        align-items: self-end;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-menu ul a,
+    .nav-auth a {
+        font-size: 16px;
+    }
+
+    .nav-auth {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar h1 {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        padding-top: 20px;
+    }
+
+    .nav-menu ul {
+        gap: 18px;
+    }
+}
